@@ -6,10 +6,10 @@
         <entry key="0">
           <value>
             <TabSessionState>
-              <option name="provider" value="codex" />
-              <option name="sessionId" value="019e2ed6-bf7e-7e23-b7ad-acb6a4bdc789" />
+              <option name="provider" value="claude" />
+              <option name="sessionId" value="e49c8366-4af1-4bae-8ab9-3eb76cfec625" />
               <option name="cwd" value="$PROJECT_DIR$" />
-              <option name="model" value="gpt-5.4" />
+              <option name="model" value="claude-sonnet-4-6[1m]" />
               <option name="permissionMode" value="bypassPermissions" />
               <option name="reasoningEffort" value="high" />
             </TabSessionState>
